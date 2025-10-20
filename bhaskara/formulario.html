@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Equação do 2º Grau</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url('meme6.jpg'); 
+            background-size: 100% 100%;
+            background-position: center; 
+            background-repeat: no-repeat; 
+            background-color: #f4f4f4; 
+        }
+        .container {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 450px;
+            text-align: center;
+        }
+        .instructions {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .equation {
+            font-size: 24px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .equation input {
+            width: 60px;
+            padding: 8px;
+            margin: 0 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            text-align: center;
+        }
+        input[type="submit"] {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            background-color: #28a745;
+            color: #fff;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            Preencha os valores de <b>a</b>, <b>b</b> e <b>c</b> para calcular as raízes da equação do 2º grau:
+        </div>
+        <form action="calculo.php" method="post">
+            <div class="equation">
+                <input type="number" id="a" name="a" step="any" placeholder="_" required>x<sup>2</sup> + 
+                <input type="number" id="b" name="b" step="any" placeholder="_" required>x + 
+                <input type="number" id="c" name="c" step="any" placeholder="_" required>
+            </div>
+            <input type="submit" value="Calcular">
+        </form>
+    </div>
+</body>
+</html>
